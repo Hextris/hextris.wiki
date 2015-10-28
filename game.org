@@ -1,11 +1,10 @@
 
-bienvenidos a hextris:
+Bienvenidos a Hextris:
 
-hextris es una variacion de tetris hexagonal muy entretenido. en este hexagonal líneas de color caeran hacia un hexágono central y necesita girar el hexágono para obtener los colores para que coincidan.
+Hextris es una variacion de tetris hexagonal muy entretenido. En este hexagono líneas de color caeran hacia un hexágono central y necesita girar el hexágono para obtener los colores que coincidan.
 
 En Hextris hay varios objetivos: primero, evitar que el hexágono se llene haciendo que las piezas caigan sin amontonarse; segundo, unir tres piezas del mismo color para que desparezcan y, tercero, crear combos que proporcionan más puntos.
 
+El juego se controla con las teclas derecha e izquierda para girar el hexagono. 
 
-El juego se controla con las teclas derecha e izquierda para girar el hexagono. fue creado de teamsnowman y se puede jugar tanto en versiones web como para iOS y Android. 
-
-a medida que avanza en el juego, las líneas se aceleran hasta que tarde o temprano no se puede continuar y el hexágono se llena de líneas coloreadas, aqui es cuando el juego se termina. Y luego reinicia su partida. Hextris fue creado por Garrett Finucane, Noé Moroze, Michael Yang, y Logan Engstrom 
+A medida que avanza el juego, las líneas se aceleran hasta que tarde o temprano no se puede continuar y el hexágono se llena de líneas coloreadas, aqui es cuando el juego se termina. Y luego reinicia su partida. Hextris fue creado por Garrett Finucane, Noé Moroze, Michael Yang, y Logan Engstrom.
