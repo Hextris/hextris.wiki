@@ -8,3 +8,13 @@ En Hextris hay varios objetivos: primero, evitar que el hexágono se llene hacie
 El juego se controla con las teclas derecha e izquierda para girar el hexagono, y con toques a cada lado en sus versiones móviles.
 
 A medida que avanza el juego, las líneas se aceleran hasta que tarde o temprano no se puede continuar y el hexágono se llena de líneas coloreadas, aqui es cuando el juego se termina. Y luego reinicia su partida. Hextris fue creado por Garrett Finucane, Noé Moroze, Michael Yang, y Logan Engstrom.
+
+Welcome to Hextris
+
+Hextris is a fun hexagonal variant of Tetris. Color blocks will fall to a central hexagon and you need to rotate the hexagon to match these blocks' colors.
+
+In Hextris, you have various goals: first, avoid filling the hexagon with blocks by collecting non-matching colors; second, join three or more blocks of the same color to make them disappear and gain score; and third, achieve combos for more points.
+
+The game is controlled with arrow keys of your keyboard, and by tapping when playing mobile versions.
+
+As the game advances, blocks will fall faster and sooner or later you won't be able to continue, as the hexagon fills with colored blocks, this is where the game ends. The restarts the game. Hextris was created by Garrett Finucane, Noé Moroze, Michael Yang, y Logan Engstrom.
